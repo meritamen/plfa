@@ -343,7 +343,7 @@ inc (lhs O) = lhs I
 inc (lhs I) = (inc lhs) O
 
 to : ℕ → Bin
-to zero    = ⟨⟩ O
+to zero    = ⟨⟩
 to (suc x) = inc (to x)
 
 from : Bin → ℕ
