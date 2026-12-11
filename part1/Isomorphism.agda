@@ -261,6 +261,7 @@ record _⇔_ (A B : Set) : Set where
     to   : A → B
     from : B → A
 open _⇔_
+infix 3 _⇔_
 
 ⇔-refl : {A : Set}
   → A ⇔ A
